@@ -168,4 +168,4 @@ clicklens/
   - All unit and integration tests passing (`go test ./... -v`).
   - Frontend production build verified (`npm run build`).
   - Headless Chrome and FFmpeg animated GIF and screenshot suite generated in `docs/images/`.
-  - Dual-portfolio sync executed across `mtlg-site` and `mtlglabs-space`.
+  - Portfolio catalog metadata updated.
